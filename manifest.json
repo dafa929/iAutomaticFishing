@@ -1,14 +1,14 @@
 {
-    "entry": "iAutomaticFishing.dll",
+    "entry": "libiAutomaticFishing.so",
     "name": "iAutomaticFishing",
     "type": "native",
-    "platform": "universal",
+    "platform": "android",
     "passive": false,
-    "version": "${modVersion}",
-    "author": "MiracleForest",
-    "description": "A Minecraft Autofish mod for the LeviLamina mod loader.",
+    "version": "1.6.0",
+    "author": "MiracleForest (Android Port by dafa929)",
+    "description": "A Minecraft Autofish mod ported for LeviLauncher Android.",
     "extraInfo": {
-        "github": "https://github.com/MiracleForest/iAutomaticFishing"
+        "github": "https://github.com/dafa929/iAutomaticFishing"
     },
     "dependencies": [],
     "optionalDependencies": [],
