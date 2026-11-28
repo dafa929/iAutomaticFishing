@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/dafa929/iAutomaticFishing"
-version = "1.6.0"
+version = "1.6.1"
 
 [info]
 name = "iAutomaticFishing"
@@ -15,7 +15,7 @@ platform = "android-arm64"
 [[variants.client.assets]]
 type = "zip"
 urls = [
-  "https://github.com/dafa929/iAutomaticFishing/releases/download/v1.6.0/iAutomaticFishing-android-arm64.zip"
+  "https://github.com/dafa929/iAutomaticFishing/releases/download/v1.6.1/iAutomaticFishing-android-arm64.zip"
 ]
 placements = [
   { type = "dir", src = "iAutomaticFishing/", dest = "mods/iAutomaticFishing/" }

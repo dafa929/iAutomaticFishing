@@ -4,7 +4,7 @@
     "type": "native",
     "platform": "android",
     "passive": false,
-    "version": "1.6.0",
+    "version": "1.6.1",
     "author": "MiracleForest (Android Port by dafa929)",
     "description": "A Minecraft Autofish mod ported for LeviLauncher Android.",
     "extraInfo": {
